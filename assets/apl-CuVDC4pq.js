@@ -1,0 +1,1 @@
+var a=[{name:"apl",scopeName:"source.apl",displayName:"APL",patterns:[],repository:{}}];export{a as default};

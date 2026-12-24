@@ -1,0 +1,1 @@
+var o=[{name:"logo",scopeName:"source.logo",displayName:"Logo",patterns:[],repository:{}}];export{o as default};

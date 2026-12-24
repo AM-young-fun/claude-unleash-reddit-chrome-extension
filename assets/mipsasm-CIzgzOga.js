@@ -1,0 +1,1 @@
+var s=[{name:"mipsasm",scopeName:"source.mips",displayName:"MIPS Assembly",aliases:["mips"],patterns:[],repository:{}}];export{s as default};

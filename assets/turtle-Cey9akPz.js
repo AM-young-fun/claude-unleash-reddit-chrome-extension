@@ -1,0 +1,1 @@
+var e=[{name:"turtle",scopeName:"source.turtle",displayName:"Turtle",patterns:[],repository:{}}];export{e as default};

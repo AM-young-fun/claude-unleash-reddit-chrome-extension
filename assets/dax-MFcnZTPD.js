@@ -1,0 +1,1 @@
+var a=[{name:"dax",scopeName:"source.dax",displayName:"DAX",patterns:[],repository:{}}];export{a as default};

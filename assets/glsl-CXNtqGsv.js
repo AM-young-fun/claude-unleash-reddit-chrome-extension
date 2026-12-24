@@ -1,0 +1,1 @@
+import{Q as s}from"./lastWindow-WKNmcCNt.js";var a=s({default:()=>e}),e=[{name:"glsl",scopeName:"source.glsl",displayName:"GLSL",patterns:[],repository:{}}];export{a as n,e as t};

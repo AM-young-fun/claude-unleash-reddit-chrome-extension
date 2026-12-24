@@ -1,0 +1,1 @@
+var a=[{name:"sparql",scopeName:"source.sparql",displayName:"SPARQL",patterns:[],repository:{}}];export{a as default};

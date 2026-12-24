@@ -18,7 +18,7 @@ This project publishes an unpacked Chrome extension based on the official **Clau
 
 > This site is not allowed due to safety restrictions.
 
-The installable `.zip` is attached to the **[v1.0.121 release](https://github.com/AM-young-fun/claude-unleash-reddit-chrome-extension/releases/tag/v1.0.121)**. This repository's working tree contains documentation only; the extension source is not tracked here.
+The full extension source is tracked in this repository. Clone the repository and load its root folder directly as an unpacked extension, or download the pre-packaged `.zip` from the **[v1.0.121 release](https://github.com/AM-young-fun/claude-unleash-reddit-chrome-extension/releases/tag/v1.0.121)**.
 
 - **Build:** `claude-reddit-enabled-v1.0.121.zip`
 - **Release:** [v1.0.121](https://github.com/AM-young-fun/claude-unleash-reddit-chrome-extension/releases/tag/v1.0.121)
@@ -58,7 +58,11 @@ Because the patched module is shared by the side panel, service worker, and othe
 
 Requirements: Google Chrome 116 or newer (the extension uses the Side Panel API). Other Chromium-based browsers with a compatible Side Panel API may work, but are not tested.
 
-1. Download `claude-reddit-enabled-v1.0.121.zip` from the [release](https://github.com/AM-young-fun/claude-unleash-reddit-chrome-extension/releases/tag/v1.0.121) and **unzip it into a permanent folder**. Keep the folder; Chrome needs it to stay in place.
+1. Get the extension files in a permanent folder:
+   - download `claude-reddit-enabled-v1.0.121.zip` from the [release](https://github.com/AM-young-fun/claude-unleash-reddit-chrome-extension/releases/tag/v1.0.121) and unzip it, **or**
+   - clone this repository and use the repository root folder.
+
+   Keep the folder; Chrome needs it to stay in place.
 2. Open `chrome://extensions`.
 3. Turn on **Developer mode** (top right).
 4. **Disable or remove the official Claude extension** whose ID is  
@@ -110,7 +114,7 @@ Unpacked extensions do not auto-update. When a new release appears, download its
 
 > This site is not allowed due to safety restrictions.
 
-可安装的 `.zip` 放在 **[v1.0.121 Release](https://github.com/AM-young-fun/claude-unleash-reddit-chrome-extension/releases/tag/v1.0.121)** 中。本仓库工作区只保留说明文档，不存放扩展源码。
+本仓库包含完整扩展源码；克隆仓库后可以直接把仓库根目录作为未打包扩展加载，也可以下载 **[v1.0.121 Release](https://github.com/AM-young-fun/claude-unleash-reddit-chrome-extension/releases/tag/v1.0.121)** 中预打包的 `.zip`。
 
 - **构建包：** `claude-reddit-enabled-v1.0.121.zip`
 - **发布页：** [v1.0.121](https://github.com/AM-young-fun/claude-unleash-reddit-chrome-extension/releases/tag/v1.0.121)
@@ -150,7 +154,11 @@ Unpacked extensions do not auto-update. When a new release appears, download its
 
 要求：Google Chrome 116 或更新版本（使用 Side Panel API）。其他支持兼容 Side Panel API 的 Chromium 浏览器可能可用，但未经测试。
 
-1. 从 [Release](https://github.com/AM-young-fun/claude-unleash-reddit-chrome-extension/releases/tag/v1.0.121) 下载 `claude-reddit-enabled-v1.0.121.zip`，**解压到一个固定目录**。不要删除该目录，Chrome 需要从这里加载扩展。
+1. 获取扩展文件并放在固定目录：
+   - 从 [Release](https://github.com/AM-young-fun/claude-unleash-reddit-chrome-extension/releases/tag/v1.0.121) 下载 `claude-reddit-enabled-v1.0.121.zip` 并解压，**或**
+   - 克隆本仓库，直接使用仓库根目录。
+
+   不要删除该目录，Chrome 需要从这里加载扩展。
 2. 打开 `chrome://extensions`。
 3. 打开右上角的 **开发者模式**。
 4. **停用或移除官方 Claude 扩展**，其 ID 为  

@@ -1,0 +1,1 @@
+var e=[{name:"dream-maker",scopeName:"source.dm",displayName:"Dream Maker",patterns:[],repository:{}}];export{e as default};

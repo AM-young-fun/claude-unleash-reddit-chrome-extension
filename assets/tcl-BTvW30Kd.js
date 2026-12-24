@@ -1,0 +1,1 @@
+var e=[{name:"tcl",scopeName:"source.tcl",displayName:"Tcl",patterns:[],repository:{}}];export{e as default};
